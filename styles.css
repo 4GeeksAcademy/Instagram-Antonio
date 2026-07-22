@@ -14,7 +14,7 @@ body {
     top: 0;
     z-index: 100;
 }
-
+ 
 .contenido-barra h1 {
     margin: 0;
     font-size: 28px;
@@ -37,6 +37,7 @@ body {
     width: 100%;            
     max-width: 600px;      
     border-radius: 3px;
+    text-align: center;
 }
 
 .imagen-contenedor img {
@@ -55,4 +56,6 @@ body {
     line-height: 1.5;
     font-weight: 500; 
 }
+
+
 /* Con estas modificaciones del CSS ahora deberia dejar la página lo suficientemente bonita */
